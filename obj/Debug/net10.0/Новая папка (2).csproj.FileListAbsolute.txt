@@ -1,0 +1,14 @@
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).AssemblyInfoInputs.cache
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).AssemblyInfo.cs
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).csproj.CoreCompileInputs.cache
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\bin\Debug\net10.0\Новая папка (2).exe
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\bin\Debug\net10.0\Новая папка (2).deps.json
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\bin\Debug\net10.0\Новая папка (2).runtimeconfig.json
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\bin\Debug\net10.0\Новая папка (2).dll
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\bin\Debug\net10.0\Новая папка (2).pdb
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).dll
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\refint\Новая папка (2).dll
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).pdb
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\Новая папка (2).genruntimeconfig.cache
+C:\Users\ghani\OneDrive\Desktop\Новая папка (2)\obj\Debug\net10.0\ref\Новая папка (2).dll
